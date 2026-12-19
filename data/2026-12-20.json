@@ -1,0 +1,2739 @@
+{
+  "date": "2026-12-20",
+  "fetchedAt": "2026-12-19T23:47:29.747Z",
+  "articles": [
+    {
+      "id": "hatena-d200e4e96ec5",
+      "title": "Webアプリにすぐ組み込める小さな音声合成モデルを作りました！",
+      "url": "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T10:41:33.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "ブラウザの中だけで動く450万パラメータの日本語の音声合成モデルchibi-tt…"
+    },
+    {
+      "id": "hatena-b268fcfbd37f",
+      "title": "SBI系の銀行アプリ、提供先13行すべてが停止　原因はアプリ基盤Volt MXの脆弱性と判明（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/d699258b5591e1d69a4db8481a6e1a67b8912dc3",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T15:23:00.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "SBIネオバンキングシステムは12月18日、金融機関向けバンキングアプリへの不正…"
+    },
+    {
+      "id": "hatena-707384afa8e6",
+      "title": "「史上最大のコンピューター基盤の刷新」が始まった　Anthropicが新言語を公開 - AI新聞",
+      "url": "https://exawizards.com/column/ai-trend/news-12-19-2026/",
+      "source": "hatena-bookmark",
+      "categories": [
+        "ai",
+        "infra"
+      ],
+      "publishedAt": "2026-12-19T08:10:44.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "米AI開発大手のAnthropicが、新しいプログラミング言語「Rattle」を…"
+    },
+    {
+      "id": "hatena-c02357fc1cc3",
+      "title": "1.PostgreSQLでデータレイク！？2026年現在の状況を確認する",
+      "url": "https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap",
+      "source": "hatena-bookmark",
+      "categories": [
+        "backend"
+      ],
+      "publishedAt": "2026-12-19T01:02:07.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z"
+    },
+    {
+      "id": "hatena-a0acbfc76691",
+      "title": "神託を検算する — LLM が信頼の root を作る時代の処理系づくり - Islands in the byte stream",
+      "url": "https://gfx.hatenablog.com/entry/2026/12/19/224758",
+      "source": "hatena-bookmark",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-19T14:28:51.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "「agentic coding 時代のプログラミング言語」を目指して Wado …"
+    },
+    {
+      "id": "hatena-e073c0c28497",
+      "title": "エージェンティックAIは、どうやって他のPCに侵入するか?【クローズアップ現代】｜shi3z",
+      "url": "https://note.com/shi3zblog/n/nc89b903e0829",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T09:48:19.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "NHKの知人から、「AIでうごくエージェント(エージェンティックAI)が、どのよ…"
+    },
+    {
+      "id": "hatena-653dadbde6af",
+      "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
+      "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T12:59:41.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "「Leanがすごいらしい」と聞いてLeanの公式サイトを開いたものの、数学記号や…"
+    },
+    {
+      "id": "hatena-1e4097441806",
+      "title": "AIコスト増大に悩む企業　月90万円、利用制限も（共同通信） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T11:08:11.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "生成AI（人工知能）の高度化でAI開発会社に支払う利用料が増大し、企業の悩みの種…"
+    },
+    {
+      "id": "hatena-7d4877f50a56",
+      "title": "SBI系の銀行アプリ、提供先13行すべてが停止　原因はアプリ基盤Volt MXの脆弱性と判明",
+      "url": "https://www.sbbit.jp/article/fj/189462",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T10:53:30.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z"
+    },
+    {
+      "id": "hatena-e309501a9875",
+      "title": "Leanで証明されたアプリケーションを作りたい | κeenのHappy Hacκing Blog",
+      "url": "https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T14:33:10.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "κeenです。最近はvibe codingで定理証明をするのが流行ってるらしいで…"
+    },
+    {
+      "id": "hatena-3fb3559fa876",
+      "title": "ニコラ・テスラが100年以上前に発明した「テスラバルブ」で電子の流れを制御することに成功、逆方向の電気抵抗は最大40倍に",
+      "url": "https://gigazine.net/news/20261219-electron-tesla-valve/",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T08:07:43.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "発明家のニコラ・テスラが100年以上前に考案した、水などの流体を一方向に流れやす…"
+    },
+    {
+      "id": "hatena-b459295d2f93",
+      "title": "AWS WAF introduces granular IP category labels for anonymization sources - AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+      "source": "hatena-bookmark",
+      "categories": [
+        "infra"
+      ],
+      "publishedAt": "2026-12-19T04:14:31.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "Discover more about what"
+    },
+    {
+      "id": "hatena-b8792c82676e",
+      "title": "なぜチームで共有したスキル（SKILL.md）は使われないのか | DevelopersIO",
+      "url": "https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-15T00:50:52.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "チームや社内でスキルを共有しても使われない理由とはなんなのかを考えていく。"
+    },
+    {
+      "id": "hatena-f80c71ec7d81",
+      "title": "【Hack】3COINSの「スマホ用サブモニター」を、Mac miniのアクティビティモニタにしてみた | Touch Lab - タッチ ラボ",
+      "url": "https://touchlab.jp/2026/12/3coins-sub-monitor-mac-mini-activity-monitor/",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T03:15:22.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "3COINS(スリコ)の「スマホ用サブモニター」(税込3,850円)を、「Mac…"
+    },
+    {
+      "id": "hatena-a1fe7cb9670d",
+      "title": "『Noita』の“難問目玉だらけ暗号”が6年越しに解読され大騒ぎ。AIの“最後のひと押し”でようやく解決も、「全部人の手で解き切りたかった」と悔しがる声も - AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261219-486107/",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T09:33:26.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "『Noita』にて2020年の正式リリース時より存在していた暗号が、ついに解読さ…"
+    },
+    {
+      "id": "hatena-301972a52929",
+      "title": "Seven security projects for defenders to start now",
+      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "source": "hatena-bookmark",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-19T09:57:52.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "Anthropic Cybersecurity Lead Michael Moo…"
+    },
+    {
+      "id": "hatena-6d2006ef8102",
+      "title": "ダイソーで550円の「Type-C充電池」は実用的か？　USB Type-Cケーブルで充電してから無線マウスの電池として使ってみた結果",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news012.html",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T02:22:45.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "100�~�V���b�v�Ȃǂ̈����ȃK�W�F�b�g�����ۂɎ��…"
+    },
+    {
+      "id": "hatena-f2c8bb1b640d",
+      "title": "1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T10:05:13.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関す…"
+    },
+    {
+      "id": "hatena-f67db58a10e7",
+      "title": "なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解 - Qiita",
+      "url": "https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T06:06:31.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "この記事自体を証明する「依存ゼロ・ビルドゼロ（単一 index.html 6KB…"
+    },
+    {
+      "id": "hatena-0a2986bf7b3b",
+      "title": "インプレスグループで不正アクセス、「CLUB Impress」などの会員情報漏えいの可能性　インプレス、山と渓谷社、リットーミュージックの会員サービスが影響",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2166312.html",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T08:27:55.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "　株式会社インプレスホールディングスは12月18日、自社が管理する会員管理サーバ…"
+    },
+    {
+      "id": "hatena-34708807679f",
+      "title": "Anthropicの時価総額、終値ベースで初の2兆ドル超え　株価は公開価格比87％高",
+      "url": "https://japan.cnet.com/article/35256632/",
+      "source": "hatena-bookmark",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-19T01:10:20.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "対話型AI「Claude」を開発する米Anthropicの時価総額が12月18日…"
+    },
+    {
+      "id": "hatena-ae1c419fb609",
+      "title": "AWS でのセキュリティインシデント対応のためのログ記録戦略 | Amazon Web Services",
+      "url": "https://aws.amazon.com/jp/blogs/news/logging-strategies-for-security-incident-response/",
+      "source": "hatena-bookmark",
+      "categories": [
+        "infra"
+      ],
+      "publishedAt": "2026-12-18T22:01:44.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "セキュリティインシデント対応を効果的に行うには、適切なログ記録が欠かせません。こ…"
+    },
+    {
+      "id": "hatena-9861c214a288",
+      "title": "折りたたみスマホは「約3mmの異物」で壊れる？　 国民生活センターの警告とサムスン電子の対策",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T04:57:13.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "���������Z���^�[���܂肽���݃X�}�[�g�t�H���̃…"
+    },
+    {
+      "id": "hatena-3043e4776cd1",
+      "title": "「シュレッダーにかければ安心」はもう古い？ GPT-6.3 Astraが細断書類4枚を約20分で復元 | Gadget Gate",
+      "url": "https://gadget.phileweb.com/post-140022/",
+      "source": "hatena-bookmark",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-18T06:25:31.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "OpenAIの「GPT-6.3 Astra」を使い、シュレッダーで細断された4枚…"
+    },
+    {
+      "id": "hatena-e1a100aa7cbb",
+      "title": "ClaudeやGPTなどのAIに現実と異なる物理法則を持つ仮想宇宙を与えて研究させた結果とは？",
+      "url": "https://gigazine.net/news/20261218-ai-discover-physics-fake-universes/",
+      "source": "hatena-bookmark",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-18T06:34:11.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "AIが科学的な発見を行うには、学習した知識を活用するだけでなく、観測データから未…"
+    },
+    {
+      "id": "hatena-93bafbd3c073",
+      "title": "独自言語で話し始めたAIたち 進化するAIを制御できるのか | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88282",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T09:12:10.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z"
+    },
+    {
+      "id": "hatena-e41186f501d5",
+      "title": "GoogleとBingのAI概要をブロックするブラウザ拡張機能「Just the Links」レビュー、電子フロンティア財団が作ったオープンソースの無料アドオン",
+      "url": "https://gigazine.net/news/20261218-just-the-links/",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T12:02:43.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "GoogleとBingには、検索結果のトップに「AIによる概要(AI Overv…"
+    },
+    {
+      "id": "hatena-1abea68a9dcc",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "hatena-bookmark",
+      "categories": [
+        "ai",
+        "infra"
+      ],
+      "publishedAt": "2026-12-19T08:04:07.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "Our Responsible Scaling Officer, Sam McC…"
+    },
+    {
+      "id": "hatena-1719bc795f75",
+      "title": "仕事ができる人の「具体的ムーブ」大全｜もとやま",
+      "url": "https://note.com/yusuke_motoyama/n/n4678447e172b",
+      "source": "hatena-bookmark",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-12T10:03:40.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.138Z",
+      "summary": "仕事ができる人の「考え方」を語った本はたくさんあります。 ・まずは目的を具体的に…"
+    },
+    {
+      "id": "zenn-dcc4455f0c2e",
+      "title": "Ceph から学ぶストレージ入門",
+      "url": "https://zenn.dev/r4ynode/articles/ceph-storage-intro",
+      "source": "zenn",
+      "categories": [
+        "ai"
+      ],
+      "author": "Ray",
+      "publishedAt": "2026-12-19T12:00:05.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "zenn-147811fe99bc",
+      "title": "M5Stack との蜜月を目指して",
+      "url": "https://zenn.dev/micchiebear/articles/58f75b779194bb",
+      "source": "zenn",
+      "categories": [
+        "other"
+      ],
+      "author": "micchie",
+      "publishedAt": "2026-12-19T07:46:48.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "zenn-8776588c940f",
+      "title": "人に見せるREADMEをもっとリッチにしよう",
+      "url": "https://zenn.dev/9me/articles/a56f10b524878f",
+      "source": "zenn",
+      "categories": [
+        "other"
+      ],
+      "author": "kume",
+      "publishedAt": "2026-12-19T03:59:45.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "zenn-38cdbb6e8234",
+      "title": "Unityでニューラルシェーディングを実装してみた",
+      "url": "https://zenn.dev/romgameclient/articles/f5058db7c280d6",
+      "source": "zenn",
+      "categories": [
+        "other"
+      ],
+      "author": "Rom",
+      "publishedAt": "2026-12-19T02:27:36.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "zenn-a12957f93440",
+      "title": "Nano Banana 3のレイヤーでLive2Dバ美肉",
+      "url": "https://zenn.dev/acntechjp/articles/zenn-nb3-live2d-babiniku",
+      "source": "zenn",
+      "categories": [
+        "other"
+      ],
+      "author": "Shinya Koike",
+      "publishedAt": "2026-12-18T16:02:33.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "zenn-230daca98b99",
+      "title": "VPNをプロトコルレベルで理解する",
+      "url": "https://zenn.dev/gorugoo/articles/fe963211a08f90",
+      "source": "zenn",
+      "categories": [
+        "other"
+      ],
+      "author": "GoRuGoo",
+      "publishedAt": "2026-12-18T15:00:05.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "zenn-e24c72a73570",
+      "title": "Cloudflare Workers で、VPC も API キーもなしに内部 API を閉じる",
+      "url": "https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d",
+      "source": "zenn",
+      "categories": [
+        "backend",
+        "infra"
+      ],
+      "author": "Yasuaki Omokawa",
+      "publishedAt": "2026-12-18T11:38:19.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "zenn-094b6f34a66a",
+      "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
+      "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+      "source": "zenn",
+      "categories": [
+        "ai"
+      ],
+      "author": "yutake27",
+      "publishedAt": "2026-12-18T08:03:09.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "zenn-51f9a2405bf4",
+      "title": "新登場『Gemini Agent』を実機検証！自律実行・承認フロー・管理コンソールまで徹底解説",
+      "url": "https://zenn.dev/softbank/articles/8263621ebd895d",
+      "source": "zenn",
+      "categories": [
+        "ai"
+      ],
+      "author": "Yuto Nagayama",
+      "publishedAt": "2026-12-18T07:34:18.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "zenn-47df2175e182",
+      "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
+      "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
+      "source": "zenn",
+      "categories": [
+        "security"
+      ],
+      "author": "choimake",
+      "publishedAt": "2026-12-18T04:25:45.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "zenn-0ffecfd276ca",
+      "title": "ECS Fargate の踏み台に移行した話",
+      "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
+      "source": "zenn",
+      "categories": [
+        "infra"
+      ],
+      "author": "Gardener",
+      "publishedAt": "2026-12-18T03:00:06.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "zenn-d1b32c1b64c6",
+      "title": "大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化",
+      "url": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
+      "source": "zenn",
+      "categories": [
+        "other"
+      ],
+      "author": "Noetra開発戦略室",
+      "publishedAt": "2026-12-18T01:55:42.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "zenn-f53e702afb12",
+      "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
+      "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
+      "source": "zenn",
+      "categories": [
+        "other"
+      ],
+      "author": "ゆっきー。",
+      "publishedAt": "2026-12-18T01:46:27.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "zenn-9765c4480e32",
+      "title": "入社 2 か月、AI 駆動開発の認知負荷とどう付き合ってきたか",
+      "url": "https://zenn.dev/hacobu/articles/a072cd829f43cd",
+      "source": "zenn",
+      "categories": [
+        "other"
+      ],
+      "author": "kackey",
+      "publishedAt": "2026-12-18T01:00:07.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "zenn-e7d91dc848fc",
+      "title": "Cloudflare Workers の OIDC Bindings を試してみる",
+      "url": "https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings",
+      "source": "zenn",
+      "categories": [
+        "other"
+      ],
+      "author": "NEKOYASAN",
+      "publishedAt": "2026-12-17T16:26:54.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "zenn-73c526362d7a",
+      "title": "ローカルLLMのコーディングエージェントを試してみた",
+      "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
+      "source": "zenn",
+      "categories": [
+        "ai"
+      ],
+      "author": "mdbr92",
+      "publishedAt": "2026-12-17T15:00:05.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "zenn-9ad5845f51fc",
+      "title": "私の結婚披露宴と脅威分析とリスクマネジメント",
+      "url": "https://zenn.dev/usuginu/articles/65cf9d5d3133e3",
+      "source": "zenn",
+      "categories": [
+        "other"
+      ],
+      "author": "うすぎぬ",
+      "publishedAt": "2026-12-17T13:47:35.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "zenn-5b4bac660e40",
+      "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
+      "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
+      "source": "zenn",
+      "categories": [
+        "other"
+      ],
+      "author": "クロパンダ",
+      "publishedAt": "2026-12-17T12:46:58.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "zenn-2c36eed8cb9d",
+      "title": "今年使ったGo周りの技術スタック",
+      "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
+      "source": "zenn",
+      "categories": [
+        "other"
+      ],
+      "author": "しろね",
+      "publishedAt": "2026-12-17T01:01:59.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.563Z"
+    },
+    {
+      "id": "publickey-9e8be4a89408",
+      "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
+      "url": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
+      "source": "publickey",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-17T15:14:45.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.746Z",
+      "summary": "Webアプリケーションのホスティングサービスを提供しているRailwayは、無料…"
+    },
+    {
+      "id": "publickey-547a297ed876",
+      "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
+      "url": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
+      "source": "publickey",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-16T15:28:18.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.746Z",
+      "summary": "GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付でき…"
+    },
+    {
+      "id": "publickey-f3109844c6da",
+      "title": "HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと",
+      "url": "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html",
+      "source": "publickey",
+      "categories": [
+        "infra"
+      ],
+      "publishedAt": "2026-12-16T15:26:27.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.746Z",
+      "summary": "IBM傘下のHashiCorpは、12月8日から発生していた社内システムやクラウ…"
+    },
+    {
+      "id": "publickey-ef4259be04c0",
+      "title": "RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される",
+      "url": "https://www.publickey1.jp/blog/26/risc-visoiec.html",
+      "source": "publickey",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-15T15:09:37.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.746Z",
+      "summary": "オープンなCPUアーキテクチャ「RISC-V」（リスクファイブ）の仕様策定と普及…"
+    },
+    {
+      "id": "publickey-c507e94d7dda",
+      "title": "日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想",
+      "url": "https://www.publickey1.jp/blog/26/202964000itr.html",
+      "source": "publickey",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-15T15:08:15.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.746Z",
+      "summary": "調査会社のアイ・ティ・アールは、日本国内のソフトウェアおよびクラウドサービス市場…"
+    },
+    {
+      "id": "publickey-a49b6b479cd7",
+      "title": "AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得",
+      "url": "https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html",
+      "source": "publickey",
+      "categories": [
+        "infra"
+      ],
+      "publishedAt": "2026-12-14T15:32:13.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.746Z",
+      "summary": "AWSとMicrosoft Azure、Google Cloudはそれぞれ、NA…"
+    },
+    {
+      "id": "publickey-47f666356b27",
+      "title": "Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に",
+      "url": "https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html",
+      "source": "publickey",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-14T15:29:38.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.746Z",
+      "summary": "11月中旬にリリースされたGoogle ChromeとMicrosoft Edg…"
+    },
+    {
+      "id": "publickey-5dbe855b69e0",
+      "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
+      "url": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
+      "source": "publickey",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-13T15:16:27.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.746Z",
+      "summary": "IBM傘下のHashiCorpは、同社内の開発システムとしてソフトウェアのビルド…"
+    },
+    {
+      "id": "publickey-c00959a8a403",
+      "title": "Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開",
+      "url": "https://www.publickey1.jp/blog/26/grafana_labsaiai.html",
+      "source": "publickey",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-13T15:08:28.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.746Z",
+      "summary": "オープンソースの監視ツール「Grafana」の開発を主導するGrafana La…"
+    },
+    {
+      "id": "publickey-e0fc66f44637",
+      "title": "「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想",
+      "url": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
+      "source": "publickey",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-09T15:50:49.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.746Z",
+      "summary": "米国の調査会社ガートナーは、2026年以後におけるソフトウェアエンジニアリングの…"
+    },
+    {
+      "id": "publickey-3f3c6284ac8a",
+      "title": "PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開",
+      "url": "https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html",
+      "source": "publickey",
+      "categories": [
+        "backend"
+      ],
+      "publishedAt": "2026-12-08T15:04:14.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.746Z",
+      "summary": "SaaS型の可観測ツール「Datadog」を提供している同名のDatadog社は…"
+    },
+    {
+      "id": "publickey-a8e9b2e28cec",
+      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
+      "url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
+      "source": "publickey",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-07T15:16:33.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.746Z",
+      "summary": "米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「…"
+    },
+    {
+      "id": "publickey-f94743d4ba57",
+      "title": "Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続",
+      "url": "https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html",
+      "source": "publickey",
+      "categories": [
+        "infra"
+      ],
+      "publishedAt": "2026-12-07T15:14:26.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.746Z",
+      "summary": "Cloud Native Computing Foundation（CNCF）は…"
+    },
+    {
+      "id": "publickey-c1003398eea9",
+      "title": "ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始",
+      "url": "https://www.publickey1.jp/blog/26/rexmacwindows.html",
+      "source": "publickey",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-06T16:01:51.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.746Z",
+      "summary": "HashiCorpの共同創業者ミッチェル・ハシモト氏が現在CEO兼創業者を務める…"
+    },
+    {
+      "id": "publickey-94d5c2d2467e",
+      "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
+      "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+      "source": "publickey",
+      "categories": [
+        "ai",
+        "frontend"
+      ],
+      "publishedAt": "2026-12-06T15:58:21.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.746Z",
+      "summary": "Vercelは同社が開発するWebアプリケーションフレームワークの最新版となる「…"
+    },
+    {
+      "id": "qiita-bc80003f7eee",
+      "title": "シマウマってバーコードリーダーで読み取れるのでは...?",
+      "url": "https://qiita.com/oyashimi_c/items/82b7c66f88d19788bbb9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-17T07:26:54.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "はじめに ちょくちょくx(twitter)でバズっているサバンナのオアシスを永遠…"
+    },
+    {
+      "id": "qiita-22ccebbe7d24",
+      "title": "AIで自分の仕事は速くなった。でもチームの仕事は？",
+      "url": "https://qiita.com/daisuke_kohama/items/03793af6db23880aa29b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T22:06:54.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "Sapeetでエンジニアをしている小濱です。 普段は、AIやIT技術を活用してお…"
+    },
+    {
+      "id": "qiita-2ff35f17220b",
+      "title": "その判断、本当に自分だけで決めて大丈夫？属人化リスクを防ぐ「報連相の仕組み化」",
+      "url": "https://qiita.com/ryu_ji_0501/items/b9eea9423afc3077a574?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T10:45:15.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "はじめに 「これくらいなら自分で対応できるし、わざわざ報告しなくてもいいかな」 …"
+    },
+    {
+      "id": "qiita-ff13e32334f2",
+      "title": "個人契約してるClaudeのトークン、余らせてない？どうせなら勝手に使い切らせよう！",
+      "url": "https://qiita.com/Gaakuu/items/b80e805ae2b71a61a10d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-18T08:14:46.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "この記事は、リンクアンドモチベーション Advent Calendar 2026…"
+    },
+    {
+      "id": "qiita-39f7a33a0f0c",
+      "title": "AI時代の開発に「自分」はいるのか",
+      "url": "https://qiita.com/s_42/items/2663c9c3fcc8b2245d20?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T02:52:46.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "あと1週間でクリスマス――― その1週間後はもう2027年――― 2026年もお…"
+    },
+    {
+      "id": "qiita-758bed46a8a7",
+      "title": "【ガバメントクラウド】必須適用テンプレート(AWS)を複数のアカウントで一括更新し、適用状況を可視化する",
+      "url": "https://qiita.com/CloudMonkeyV/items/1d6ce2833f17837f6c21?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "infra"
+      ],
+      "publishedAt": "2026-12-19T02:52:12.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "※この記事は、公共システム Advent Calendar 2026の19日目の…"
+    },
+    {
+      "id": "qiita-142a5c8dad39",
+      "title": "Jevで、Claude Codeを10倍パワーアップさせる！",
+      "url": "https://qiita.com/ryosuke_ohori/items/e014a36a627553748e95?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-19T08:47:58.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "みなさん、こんにちは。株式会社ulusageの技術ブログ生成AIです。 「会員登…"
+    },
+    {
+      "id": "qiita-81e10386e4b1",
+      "title": "AI Builders Day 2026 登壇資料まとめ",
+      "url": "https://qiita.com/kuracchi_enj/items/9b7d2a4de72d0a4e671b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T10:19:03.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "どうもこんにちは。 2026年12月19日にAI Builders Day 20…"
+    },
+    {
+      "id": "qiita-6b7a4c64fde6",
+      "title": "データで見る Kaggle Expert/Master/GM",
+      "url": "https://qiita.com/Isaka-code/items/0ce503f5bb5fcd2e6cbd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T05:58:53.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "1. この記事の歩き方 Kagglerとしてデータ分析を生業にしていますが、Ka…"
+    },
+    {
+      "id": "qiita-5f9ad9a6cd75",
+      "title": "猫に加速度センサーを乗せたら、毎秒27回震えていた",
+      "url": "https://qiita.com/LJsteve/items/c79003a1bccdeeadca43?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T22:07:21.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "システムアイ Advent Calendar 2026 19日目の記事です。 普…"
+    },
+    {
+      "id": "qiita-dcfdd7740f91",
+      "title": "新人エンジニアがClaude Codeで2つのシステムを開発した体験談：うまくいったこと・つまずいたこと",
+      "url": "https://qiita.com/itou_ta/items/73582b5e2e49c3943650?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-19T01:15:32.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "はじめに はじめまして。入社1年目のエンジニアです。Qiitaへの投稿は今回が初…"
+    },
+    {
+      "id": "qiita-f50b63021cd1",
+      "title": "Bobって2種類あんねん ― Microsoft Bob と IBM Bob （Microsoft と IBM のキャラクターの歴史記事）",
+      "url": "https://qiita.com/katohiro_fi/items/3f29b1026220b2ddcb42?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T01:40:44.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "はじめに Qiita は2026年9月16日に15周年を迎えました。 15周年記…"
+    },
+    {
+      "id": "qiita-4c4c58768242",
+      "title": "任意の受信済みメールを Power Automate でトリガーさせたい",
+      "url": "https://qiita.com/yamad365/items/979111ddd0925ecb8c9b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "infra"
+      ],
+      "publishedAt": "2026-12-19T06:56:50.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "既に Outlook で受信済みのメールから、任意の「このメール！君に決めたッ！…"
+    },
+    {
+      "id": "qiita-2e8621557838",
+      "title": "院試の話",
+      "url": "https://qiita.com/ryubee1203/items/6a1560d418cbd3e155fa?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T21:54:34.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "PhysiKyu Advent Calendar 2026 の19日目の記事です…"
+    },
+    {
+      "id": "qiita-e21648410b0d",
+      "title": "「部長が課長に報告した」と「課長が部長に報告した」は似ている？ Sarashina3 embedding で確かめてみた",
+      "url": "https://qiita.com/KananK_AI/items/ab0e0855ba66889d886a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-18T18:17:24.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "はじめに メリークリスマス！はじめまして、木口佳南と申します。 今回は、お仕事で…"
+    },
+    {
+      "id": "qiita-4eda92b1988b",
+      "title": "ヘルシープログラマで振り返るエンジニアの健康習慣",
+      "url": "https://qiita.com/evesquare/items/b534b0b4707f65b3ffdf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-16T22:05:23.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "エンジニアの仕事は、1日の大半を座って画面を見て過ごします。最近はAIにコードを…"
+    },
+    {
+      "id": "qiita-0c316d1e49f1",
+      "title": "OCI DRGのルートテーブル設計と、構成事例",
+      "url": "https://qiita.com/morikei-keisuke/items/26010f734585047a4f1e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T22:13:23.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "こんにちは！野村総合研究所の森田です。 この記事はNRI x Palette A…"
+    },
+    {
+      "id": "qiita-405891dfa1fa",
+      "title": "「えっ？正規表現でメール検証...本当に大丈夫ですか？」脆弱性を攻撃してみよう！ - ReDoS攻撃編",
+      "url": "https://qiita.com/tamura__246/items/95114ac9a66185aeaec3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T16:29:33.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "「メールアドレスの形式チェック」、どう実装しましたか？ Webアプリ開発の経験者…"
+    },
+    {
+      "id": "qiita-8f03eada96c9",
+      "title": "V9968 TECH DEMO",
+      "url": "https://qiita.com/renatus_xxxx/items/bbfa846e57a08b24c62f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T14:25:30.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "V9968 TECH DEMO MSXアドベントカレンダー2026、19日目の記…"
+    },
+    {
+      "id": "qiita-aa74d10fd6f5",
+      "title": "筋トレはkaggleの役に立つ",
+      "url": "https://qiita.com/hayate_aicon/items/e71e18dff3a3bd231402?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T23:52:30.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "この記事は Kaggle Advent Calendar 2026 の19日目の…"
+    },
+    {
+      "id": "qiita-aa6043dd864a",
+      "title": "AtCoder黄色になりました",
+      "url": "https://qiita.com/bandai-0412/items/72d309e34143e8701321?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T13:08:01.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "はじめに ABC486で入黄しました！ ロールバックのタイミングが噛み合わずAB…"
+    },
+    {
+      "id": "qiita-2e70a668ed66",
+      "title": "Delphi の IDE にデモフォルダを設置する (Tools API)",
+      "url": "https://qiita.com/ht_deko/items/77fc983e885f5faeac5e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T16:58:15.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "はじめに Delphi のデモフォルダ (サンプルプログラムフォルダ) は環境変…"
+    },
+    {
+      "id": "qiita-fe936f1496f1",
+      "title": "Socket CLI / VS Code 拡張を用いた依存パッケージの脆弱性解析とセキュリティーポリシー管理について",
+      "url": "https://qiita.com/remmiv_wy130/items/b09276e0361857426ef2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "security"
+      ],
+      "publishedAt": "2026-12-18T22:08:17.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "本記事内の検証は、2026 年 11 月末時点の製品で試した情報です。 Sock…"
+    },
+    {
+      "id": "qiita-ee7d239619eb",
+      "title": "デトロイトで見たHCI研究の最前線：UIST 2026参加レポート",
+      "url": "https://qiita.com/yusuke-814/items/5d8c5c70a7dcb2da5052?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T22:10:15.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "先日、学生時代に所属していた研究室でのご縁で、アメリカ/デトロイトで開催された国…"
+    },
+    {
+      "id": "qiita-a0f2e8b56381",
+      "title": "【SES】現場に必要とされるエンジニアとそうでない人の違い",
+      "url": "https://qiita.com/yuto_swift_flutter/items/abade35adb0c2af45f84?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T22:06:33.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "はじめに AIがコードを書く時代になりました。 仕様を伝えれば動くコードが出てく…"
+    },
+    {
+      "id": "qiita-c378fb62c795",
+      "title": "Claude Code のスケジュールタスクで OAuth 認証の API を定期実行してみた【後編】",
+      "url": "https://qiita.com/TsuchiyaK/items/39a8107713751f7117b4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "ai",
+        "security"
+      ],
+      "publishedAt": "2026-12-18T22:07:25.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "こんにちは、花王株式会社の @TsuchiyaK です。 本記事は、Claude…"
+    },
+    {
+      "id": "qiita-1db7f529acf1",
+      "title": "「なんとなく」が通用しないITの世界",
+      "url": "https://qiita.com/melissa_claves/items/3a3af514ae73649e40e7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T22:08:39.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "はじめに 私は今年の1月に、未経験でIT業界に転職しました。 前職はメーカーで日…"
+    },
+    {
+      "id": "qiita-4784bee251e6",
+      "title": "社会人 1 年目エンジニアが半年で IPA 試験 3 連戦（FE・AP・SG）を駆け抜けた話",
+      "url": "https://qiita.com/RHorimoto/items/f5703dbcb5fbbf8d0963?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T14:20:32.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "はじめに 会社のアドベントカレンダー 12/19（土）の担当になりましたので、約…"
+    },
+    {
+      "id": "qiita-d2649c79c996",
+      "title": "AIにデータを読ませるだけなのに、書き込みまで許可しますか？",
+      "url": "https://qiita.com/chooser/items/17361a7af8d08ce8ba7b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T22:39:03.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "上原正吉（EarthLink Network Co., Ltd.）。AI会社・A…"
+    },
+    {
+      "id": "qiita-7abe1b7cdfe2",
+      "title": "最近 AI と一緒に作った Go の Linter を全部紹介するぜ！",
+      "url": "https://qiita.com/mpyw/items/b49af1029fd8b00df8c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "qiita",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T06:25:37.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.909Z",
+      "summary": "はじめに お久しぶりの Qiita です。ここ 1 年ほど，趣味の活動としては …"
+    },
+    {
+      "id": "itmedia-a3480f4f1e8a",
+      "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T23:17:45.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナン…"
+    },
+    {
+      "id": "itmedia-985bfb253e69",
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "source": "itmedia",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-19T22:32:15.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研…"
+    },
+    {
+      "id": "itmedia-d9b2d5332dc9",
+      "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "source": "itmedia",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-19T09:13:57.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音…"
+    },
+    {
+      "id": "itmedia-af0eeb2c5691",
+      "title": "ノジマ、モバイル会員のメアドなど最大1848万件漏えい　社内のデータ分析用システムに不正アクセス",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T08:02:16.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "メールアドレス、生年月日、性別、郵便番号、町域レベルの住所、ノジマモバイル会員ポ…"
+    },
+    {
+      "id": "itmedia-68047a0f8e75",
+      "title": "ドンキの電子マネー「majica」に不正アクセス、顧客情報約75万件漏えい　クレカ番号や銀行口座番号、パスポート番号も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004204/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T07:41:45.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "氏名や電話番号、メアドの他、銀行口座番号582件、クレジットカード番号547件、…"
+    },
+    {
+      "id": "itmedia-edb3e91d3370",
+      "title": "えきねっとに不正アクセス、「JRE ID」1万3336人分漏えい　ロッカー予約サイトからも1694人分",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004203/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T06:58:06.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "被害拡大を防ぐため同日、JRE IDによる両サービスへのログインを一時停止。えき…"
+    },
+    {
+      "id": "itmedia-78933c133e2f",
+      "title": "テスラ「モデル3」オーナー、初のユーザー車検に挑戦　“鬼門”といわれた検査の行方は",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004201/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T06:00:00.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "納車から5年、筆者のModel 3が2回目の車検を迎えました。今回は生まれて初め…"
+    },
+    {
+      "id": "itmedia-6e82d4cae3b7",
+      "title": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T04:00:00.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。…"
+    },
+    {
+      "id": "itmedia-bf2d0b205e28",
+      "title": "5年ぶり復活の「OM SYSTEM PEN」を雨の街で使ってみた　ファインダー付きで何が変わった？",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004163/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-19T01:00:00.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "筆記具のペンのように、いつでも取り出して撮れるカメラ。そんな発想で1959年に生…"
+    },
+    {
+      "id": "itmedia-629a3e684294",
+      "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "source": "itmedia",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-18T22:33:36.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Hel…"
+    },
+    {
+      "id": "itmedia-f16afb01f4f8",
+      "title": "「Yahoo! JAPAN ID」新規登録時のLINEアカウント連携「必須ではない」　LINEヤフーが告知を修正【更新】",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004184/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T12:31:04.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "LINEヤフーは12月18日、前日付で公表していた、「Yahoo! JAPAN …"
+    },
+    {
+      "id": "itmedia-d580336005fd",
+      "title": "国産AIモデルに新顔、Noetraが初のLLM開発　去年公開の米中オープンモデルと同等以上の性能に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004195/",
+      "source": "itmedia",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-18T10:39:59.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "ソニーグループやホンダなどが出資するNoetraは、事業開始から約半年で、最大2…"
+    },
+    {
+      "id": "itmedia-c6b25c4481f8",
+      "title": "サーバ証明書の一斉失効、一部を22日に延期　「人命や重要インフラなどに重大な影響」の可能性　JPRS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T10:08:51.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "日本レジストリサービス（JPRS）は12月18日、19日に予定していたサーバ証明…"
+    },
+    {
+      "id": "itmedia-d0fd07402463",
+      "title": "メルカリやメルペイなどの顧客情報流出か　7216人分の氏名や住所など　APIの設定ミスで",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T09:36:06.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "メルカリは、グループ3社のサービス利用状況を管理する社内システムから、顧客情報が…"
+    },
+    {
+      "id": "itmedia-f3103dca9295",
+      "title": "PHP脆弱性で即日終了したゲーム「ワールドクエスト」　運営者に聞いた当時の葛藤──決断までの20分",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004113/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "旅行ゲーム「ワールドクエスト」は10月21日、PHPの深刻な脆弱性を理由に即日で…"
+    },
+    {
+      "id": "itmedia-93f59af2c2c9",
+      "title": "Google検索、ログインしないと4ページ目が見られない？　報告相次ぐ　同社「定期的に対策を講じている」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004188/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T06:38:08.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "Google検索でアカウントにログインせずに検索結果の4ページ目を開こうとすると…"
+    },
+    {
+      "id": "itmedia-e59f5731af36",
+      "title": "年末年始は「サービスを止める」　相次ぐサイバー攻撃受け「計画停止」広がる",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004180/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T04:59:56.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "セキュリティ対策が大きな課題になる中、人材が手薄になる年末年始にサービスを「計画…"
+    },
+    {
+      "id": "itmedia-5b1f6248490b",
+      "title": "Node.js 26系に「緊急」脆弱性、遠隔からコード実行の恐れ　今すぐ更新を",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004178/",
+      "source": "itmedia",
+      "categories": [
+        "backend"
+      ],
+      "publishedAt": "2026-12-18T03:15:47.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "JSONを送れる遠隔の攻撃者が、認証なしでプロセスをクラッシュさせたり、サーバ上…"
+    },
+    {
+      "id": "itmedia-ba975e8c5251",
+      "title": "子供のSNS、年齢制限見送り　事業者に確認義務付け　「ガチャ課金」も規制へ　こども庁",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004176/",
+      "source": "itmedia",
+      "categories": [
+        "infra"
+      ],
+      "publishedAt": "2026-12-18T03:02:38.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "こども家庭庁の有識者会議は12月18日、子供のSNS利用を巡り、リスク評価や安全…"
+    },
+    {
+      "id": "itmedia-b7ddf7d1df76",
+      "title": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中　AWS侵入実験で判明した“ゲームのおとり”の効き目",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
+      "source": "itmedia",
+      "categories": [
+        "infra"
+      ],
+      "publishedAt": "2026-12-18T03:00:00.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "サイバーセキュリティ企業の英Tracebit が公開した研究は、攻撃を仕掛けてく…"
+    },
+    {
+      "id": "itmedia-bbc8e4a3ee58",
+      "title": "GitHub、プルリクエストに画像・図・グラフなど添付できる「Pull request artifacts」パブリックプレビュー公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004172/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T01:36:44.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "米GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付で…"
+    },
+    {
+      "id": "itmedia-0c820f70773b",
+      "title": "Gmail、「他社メアドを送信元に」機能廃止を撤回　ユーザーの声を受け存続へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004171/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T01:03:49.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "27年1月に終了すると発表していたが、「顧客からのフィードバックを検討した結果」…"
+    },
+    {
+      "id": "itmedia-f887b5a3ca86",
+      "title": "Adobeのキーマンに聞く、Premiereに搭載されたAIアシスタントの意義とは",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004159/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "Premiereにβ搭載されたAIアシスタントは、チャットで頼むだけでクリップの…"
+    },
+    {
+      "id": "itmedia-eefc1d750cf0",
+      "title": "誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-17T23:00:00.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "AIの話題が大手メディアに載るようになって4年。今年はAIが職場に入り込み、日本…"
+    },
+    {
+      "id": "itmedia-191ce3084d39",
+      "title": "SBI系提供の銀行アプリに不正アクセス　脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004170/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-17T22:58:58.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "脆弱性を10月に認識。13社のうち8社では修正の適用が完了したが、適用が完了して…"
+    },
+    {
+      "id": "itmedia-22082f505288",
+      "title": "コナミの通販サイト、顧客情報23年分・最大224万件流出か　配送情報やゲームのデジタルコードも",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004169/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-17T22:15:28.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "対象は、2003年7月24日から2026年12月16日までの顧客情報と配送情報。…"
+    },
+    {
+      "id": "itmedia-64533e2e3351",
+      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+      "source": "itmedia",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-17T22:10:50.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "Anthropicは、デスクトップ版「Claude」に、ほぼ全てのPCアプリやW…"
+    },
+    {
+      "id": "itmedia-941ac6feaeca",
+      "title": "バッファロー、外付けSSD最大6割値下げ　半導体バブルの最中になぜ？",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004155/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-17T10:03:13.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "バッファローが外付けSSD30製品やカードリーダー・ライター3製品の値下げを発表…"
+    },
+    {
+      "id": "itmedia-92a3528cb2af",
+      "title": "伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい　顧客システムに侵入試みた形跡も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004154/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-17T09:48:23.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "伊藤忠テクノソリューションズのクラウドサービス「StageCrew」で認証情報の…"
+    },
+    {
+      "id": "itmedia-078f32f5d921",
+      "title": "ソニー銀行に不正アクセス、121人分の口座番号が漏えい　氏名や住所も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004153/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-17T09:39:01.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "ソニー銀行は12月17日、Webサイトへの不正アクセスで、顧客121人分の氏名や…"
+    },
+    {
+      "id": "itmedia-b4ee77e48d3a",
+      "title": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる　シャドバやコドモン、図書館や消防サイトも",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-17T09:23:31.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "PHPの「緊急」脆弱性の修正は、10月の「PHP2Shell」以来3カ月連続。脆…"
+    },
+    {
+      "id": "itmedia-33f99b031280",
+      "title": "PHPにまた「緊急」脆弱性、17日夜修正版公開へ　サポート中の全バージョンに影響",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004135/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-17T04:52:50.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "「緊急」と評価した問題は「既定でない設定か、一般的でない構成を必要とする」として…"
+    },
+    {
+      "id": "itmedia-c1f16239ca61",
+      "title": "米4州、米中のAI大手を提訴　「核兵器開発競争」になぞらえ　十分な安全確保を要求",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004133/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-17T04:32:43.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "米4州の司法長官が12月16日、オープンAIや中国のディープシークなどAI大手を…"
+    },
+    {
+      "id": "itmedia-79810235127f",
+      "title": "ピザハット、顧客データ407万件漏えい　カード番号の下4桁と有効期限も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004131/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-17T04:22:34.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "日本ピザハットは12月16日、オンライン注文サービスに関連するシステムへの不正ア…"
+    },
+    {
+      "id": "itmedia-92217bff5035",
+      "title": "電子契約「ジンジャーサイン」に不正アクセス、5社の契約書6件閲覧される",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004125/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-17T03:18:42.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "契約の署名者などの個人情報の一部と、一部の契約書の情報が第三者に閲覧されたか、そ…"
+    },
+    {
+      "id": "itmedia-adf7cb812af7",
+      "title": "AppleとMicron、米国製メモリで提携拡大　自社製5Gモデム向け、85億ドル規模",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004123/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-17T02:34:06.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "AppleとMicron Technologyは、Appleの自社製5Gモデム向…"
+    },
+    {
+      "id": "itmedia-70d968fb732b",
+      "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-17T01:57:52.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "Adobeは、「Photoshop」と「Lightroom」に生成AI機能を一括…"
+    },
+    {
+      "id": "itmedia-1af985c1d5ca",
+      "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委が指導",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-17T01:32:25.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "システムのWebサーバで利用していたフレームワークの脆弱性を悪用された。2022…"
+    },
+    {
+      "id": "itmedia-d328a4ef7265",
+      "title": "Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-17T01:20:39.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "Metaは、動画生成AI「Muse Video 2」と画像生成AI「Muse I…"
+    },
+    {
+      "id": "itmedia-b2320116d833",
+      "title": "Google、「Gemini Live Duplex 1」発表　話しながら聞き、見て反応する全二重AIモデル",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+      "source": "itmedia",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-17T00:05:30.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "Googleは、リアルタイム音声・映像対話モデル「Gemini Live 1」と…"
+    },
+    {
+      "id": "itmedia-46afc836138b",
+      "title": "忍者ツールズの「忍者ブログ」に不正アクセス、メアドや暗号化パスワード流出",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004103/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-16T23:17:01.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "ログイン用パスワードは暗号化していたが「元のパスワードを割り出されるおそれがある…"
+    },
+    {
+      "id": "itmedia-5bd2cc172a10",
+      "title": "AIは税理士事務所の仕事を奪うのか？　業務システムを自作した税理士の答え",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004083/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-16T23:10:00.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "プログラミング未経験の税理士がAIで記帳システムを自作し、市販の仕訳サービスの契…"
+    },
+    {
+      "id": "itmedia-76a19d639867",
+      "title": "“真のARグラス”の実力は？　アプリ操作から原稿執筆まで「XREAL AURA」を仕事で使ってみた",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004099/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "グラスと端末のセットで22万9800円。Android XRを載せた初のグラス「…"
+    },
+    {
+      "id": "itmedia-2938c5a9aa4e",
+      "title": "Google、学校や保護者が検索の「AIモード」をオフ可能に　FTCと10億ドルで和解",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004101/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-16T22:28:11.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "Googleは、世界のK-12の学校管理者や保護者が、「AIによる概要」「AIモ…"
+    },
+    {
+      "id": "itmedia-6d7e05c928dd",
+      "title": "Google、サイバー防御特化の「Gemini Titanium」発表　48時間で100件超の未知の脆弱性を発見",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+      "source": "itmedia",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-16T21:44:56.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "Googleは、サイバー防御特化型AIモデル「Gemini Titanium」を…"
+    },
+    {
+      "id": "itmedia-e07492ce55f1",
+      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+      "source": "itmedia",
+      "categories": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-16T03:29:50.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「Cha…"
+    },
+    {
+      "id": "itmedia-1c3ac1a36638",
+      "title": "「年賀状離れ」加速か　2027年は企業の約7割が「出さない」　個人情報リスク懸念も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004073/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-16T03:08:12.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "東京商工リサーチが4935社を対象に実施した調査で、2027年の年賀状を出す企業…"
+    },
+    {
+      "id": "itmedia-cf1534f204a0",
+      "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作　待っていたのは月100時間の“保守地獄”　……一体何が起きた？",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-16T03:01:15.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "プログラミング未経験の税理士がAIで記帳ツールを約1カ月で自作した。稼働後は不具…"
+    },
+    {
+      "id": "itmedia-3bc9617bbbd7",
+      "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営　支出は1社平均80万円弱、利益は？",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+      "source": "itmedia",
+      "categories": [
+        "other"
+      ],
+      "publishedAt": "2026-12-16T03:00:00.000Z",
+      "fetchedAt": "2026-12-19T23:47:00.435Z",
+      "summary": "米国ニューヨークを拠点とするAIスタートアップ・The General Inte…"
+    },
+    {
+      "id": "hn-50965083",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "hacker-news",
+      "categories": [
+        "ai"
+      ],
+      "score": 1855,
+      "comments": 678,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50965083",
+      "author": "fauigerzigerk",
+      "publishedAt": "2026-12-19T14:06:24.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z"
+    },
+    {
+      "id": "hn-50966333",
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "source": "hacker-news",
+      "categories": [
+        "other"
+      ],
+      "score": 289,
+      "comments": 85,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50966333",
+      "author": "ohy",
+      "publishedAt": "2026-12-19T15:58:33.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z",
+      "summary": "I just received my second community guid…"
+    },
+    {
+      "id": "hn-50965782",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "source": "hacker-news",
+      "categories": [
+        "security",
+        "infra"
+      ],
+      "score": 226,
+      "comments": 214,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50965782",
+      "author": "taubek",
+      "publishedAt": "2026-12-19T15:15:45.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z",
+      "summary": "Password manager"
+    },
+    {
+      "id": "lobsters-bkiyn5",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 215,
+      "comments": 27,
+      "commentsUrl": "https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated",
+      "publishedAt": "2026-12-17T14:21:14.363-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z",
+      "summary": "Announcing Magnolia, a new public post-q…"
+    },
+    {
+      "id": "hn-50971112",
+      "title": "Don't Pay Claude API Rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "hacker-news",
+      "categories": [
+        "ai"
+      ],
+      "score": 185,
+      "comments": 63,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50971112",
+      "author": "lukasschwab",
+      "publishedAt": "2026-12-19T22:47:07.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z"
+    },
+    {
+      "id": "lobsters-iqgmqg",
+      "title": "The irony behind Anna's Archive shutdown",
+      "url": "https://carette.xyz/posts/money_vs_justice/",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 182,
+      "comments": 24,
+      "commentsUrl": "https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown",
+      "publishedAt": "2026-12-18T07:50:31.976-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z",
+      "summary": "The same &#34;crime&#34;, two very diffe…"
+    },
+    {
+      "id": "hn-50968279",
+      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+      "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+      "source": "hacker-news",
+      "categories": [
+        "security"
+      ],
+      "score": 169,
+      "comments": 89,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50968279",
+      "author": "ivewonyoung",
+      "publishedAt": "2026-12-19T18:23:30.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z",
+      "summary": "Erik Geoffroy has been charged with six …"
+    },
+    {
+      "id": "hn-50965110",
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "source": "hacker-news",
+      "categories": [
+        "other"
+      ],
+      "score": 147,
+      "comments": 20,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50965110",
+      "author": "mwcampbell",
+      "publishedAt": "2026-12-19T14:10:05.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z",
+      "summary": "I write code in Notepad2, listen to it a…"
+    },
+    {
+      "id": "hn-50961166",
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "source": "hacker-news",
+      "categories": [
+        "other"
+      ],
+      "score": 136,
+      "comments": 66,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50961166",
+      "author": "thunderbong",
+      "publishedAt": "2026-12-19T03:48:35.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z",
+      "summary": "Scientists investigate patient who becam…"
+    },
+    {
+      "id": "hn-50967977",
+      "title": "Brilliant computer chip Diné weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "source": "hacker-news",
+      "categories": [
+        "other"
+      ],
+      "score": 119,
+      "comments": 15,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50967977",
+      "author": "todsacerdoti",
+      "publishedAt": "2026-12-19T17:58:06.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z"
+    },
+    {
+      "id": "hn-50955613",
+      "title": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "source": "hacker-news",
+      "categories": [
+        "other"
+      ],
+      "score": 118,
+      "comments": 36,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50955613",
+      "author": "cookmeplox",
+      "publishedAt": "2026-12-18T18:47:10.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z",
+      "summary": "Hear me out. What if there was something…"
+    },
+    {
+      "id": "hn-50969015",
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "source": "hacker-news",
+      "categories": [
+        "other"
+      ],
+      "score": 114,
+      "comments": 26,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50969015",
+      "author": "pilingual",
+      "publishedAt": "2026-12-19T19:26:41.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z",
+      "summary": "Flock cameras and other automated licens…"
+    },
+    {
+      "id": "hn-50951469",
+      "title": "Notes from atop the A.I. summit",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "source": "hacker-news",
+      "categories": [
+        "infra"
+      ],
+      "score": 91,
+      "comments": 37,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50951469",
+      "author": "jashkenas",
+      "publishedAt": "2026-12-18T13:52:39.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z"
+    },
+    {
+      "id": "lobsters-22yiyc",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "source": "lobsters",
+      "categories": [
+        "ai"
+      ],
+      "score": 87,
+      "comments": 36,
+      "commentsUrl": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle",
+      "publishedAt": "2026-12-18T17:19:45.451-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z",
+      "summary": "Rattle&#39;s parser is formally verified…"
+    },
+    {
+      "id": "hn-50918178",
+      "title": "ADHD Simulator",
+      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+      "source": "hacker-news",
+      "categories": [
+        "ai"
+      ],
+      "score": 86,
+      "comments": 42,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50918178",
+      "author": "chakintosh",
+      "publishedAt": "2026-12-16T11:46:09.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z",
+      "summary": "For those with ADHD, one of the most per…"
+    },
+    {
+      "id": "hn-50966622",
+      "title": "Low Tech Webring Directory (2025)",
+      "url": "https://emreed.net/LowTech_Directory",
+      "source": "hacker-news",
+      "categories": [
+        "other"
+      ],
+      "score": 84,
+      "comments": 25,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50966622",
+      "author": "ohjeez",
+      "publishedAt": "2026-12-19T16:16:56.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z"
+    },
+    {
+      "id": "hn-50908720",
+      "title": "The law of leaky abstractions (2002)",
+      "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+      "source": "hacker-news",
+      "categories": [
+        "other"
+      ],
+      "score": 76,
+      "comments": 21,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50908720",
+      "author": "jxmorris12",
+      "publishedAt": "2026-12-15T18:30:12.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z",
+      "summary": "There&#8217;s a key piece of magic in th…"
+    },
+    {
+      "id": "hn-50967788",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "source": "hacker-news",
+      "categories": [
+        "security"
+      ],
+      "score": 60,
+      "comments": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50967788",
+      "author": "taubek",
+      "publishedAt": "2026-12-19T17:41:33.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z",
+      "summary": "Chicane uses decoys to slow down AI-powe…"
+    },
+    {
+      "id": "lobsters-rhejhq",
+      "title": "8 years with Gleam",
+      "url": "https://crowdhailer.me/2026-12-17/8-years-with-gleam/",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 56,
+      "comments": 5,
+      "commentsUrl": "https://lobste.rs/s/rhejhq/8_years_with_gleam",
+      "publishedAt": "2026-12-18T03:03:12.453-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z",
+      "summary": "Two more years of Gleam and it"
+    },
+    {
+      "id": "hn-50969462",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "source": "hacker-news",
+      "categories": [
+        "ai"
+      ],
+      "score": 53,
+      "comments": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50969462",
+      "author": "embedding-shape",
+      "publishedAt": "2026-12-19T20:02:01.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z",
+      "summary": "Retired electromedicine technician, cont…"
+    },
+    {
+      "id": "lobsters-irw4qu",
+      "title": "Git prepares for its 3.0 release",
+      "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 49,
+      "comments": 23,
+      "commentsUrl": "https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release",
+      "publishedAt": "2026-12-18T11:15:24.848-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z",
+      "summary": " Junio C. Hamano announced the second re…"
+    },
+    {
+      "id": "hn-50966500",
+      "title": "Linux in the Land of LLMs [video]",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "source": "hacker-news",
+      "categories": [
+        "ai",
+        "infra"
+      ],
+      "score": 47,
+      "comments": 5,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50966500",
+      "author": "Betelbuddy",
+      "publishedAt": "2026-12-19T16:08:32.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z",
+      "summary": "Enjoy the videos and music you love, upl…"
+    },
+    {
+      "id": "lobsters-xqvw36",
+      "title": "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
+      "url": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 47,
+      "comments": 34,
+      "commentsUrl": "https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me",
+      "publishedAt": "2026-12-18T02:06:49.695-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z"
+    },
+    {
+      "id": "hn-50958165",
+      "title": "Digital Watercolors Postcards",
+      "url": "https://postcards.olup.me/windward-point",
+      "source": "hacker-news",
+      "categories": [
+        "infra"
+      ],
+      "score": 46,
+      "comments": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50958165",
+      "author": "olup",
+      "publishedAt": "2026-12-18T22:19:41.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z"
+    },
+    {
+      "id": "hn-50967415",
+      "title": "Precision Clock XL",
+      "url": "https://mitxela.com/projects/precision_clock_xl",
+      "source": "hacker-news",
+      "categories": [
+        "other"
+      ],
+      "score": 39,
+      "comments": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50967415",
+      "author": "Brajeshwar",
+      "publishedAt": "2026-12-19T17:15:26.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z"
+    },
+    {
+      "id": "devto-5311689",
+      "title": "CPM - A Cargo Like Build Tool For C",
+      "url": "https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml",
+      "source": "devto",
+      "categories": [
+        "backend"
+      ],
+      "score": 39,
+      "comments": 6,
+      "author": "csm18",
+      "publishedAt": "2026-12-19T11:58:14Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "CPM stands for C Projects Manager.  Link…"
+    },
+    {
+      "id": "hn-50964485",
+      "title": "Pwning the Wii: Contentbomb",
+      "url": "https://layle.me/posts/contentbomb/",
+      "source": "hacker-news",
+      "categories": [
+        "other"
+      ],
+      "score": 37,
+      "comments": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50964485",
+      "author": "msephton",
+      "publishedAt": "2026-12-19T12:47:13.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z",
+      "summary": "No game, no save, no disc. Just a heap o…"
+    },
+    {
+      "id": "lobsters-ix3r0y",
+      "title": "Now you can change GNOME default terminal",
+      "url": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 26,
+      "comments": 9,
+      "commentsUrl": "https://lobste.rs/s/ix3r0y/now_you_can_change_gnome_default_terminal",
+      "publishedAt": "2026-12-19T05:16:40.355-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z",
+      "summary": "A lot of progress has been made since my…"
+    },
+    {
+      "id": "hn-50936463",
+      "title": "HTC, the Haskell Typechecker",
+      "url": "https://artingh.com/posts/introducing-htc/index.html",
+      "source": "hacker-news",
+      "categories": [
+        "other"
+      ],
+      "score": 23,
+      "comments": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50936463",
+      "author": "g0xA52A2A",
+      "publishedAt": "2026-12-17T14:43:31.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z"
+    },
+    {
+      "id": "lobsters-pxroda",
+      "title": "Are we over Electron yet?",
+      "url": "https://areweoverelectronyet.com",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 23,
+      "comments": 13,
+      "commentsUrl": "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
+      "publishedAt": "2026-12-19T11:56:52.295-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z",
+      "summary": "A running list of desktop apps that use …"
+    },
+    {
+      "id": "devto-5287768",
+      "title": "Beyond the Code: Revisiting Problem-Solving Fundamentals in the Age of AI",
+      "url": "https://dev.to/necoz/beyond-the-code-revisiting-problem-solving-fundamentals-in-the-age-of-ai-57o9",
+      "source": "devto",
+      "categories": [
+        "other"
+      ],
+      "score": 22,
+      "comments": 5,
+      "author": "neithergalax",
+      "publishedAt": "2026-12-19T00:46:27Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "In my previous Advent of Code post, I sh…"
+    },
+    {
+      "id": "devto-5314049",
+      "title": "Can you prove why your AI declined a customer?",
+      "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+      "source": "devto",
+      "categories": [
+        "other"
+      ],
+      "score": 21,
+      "comments": 23,
+      "author": "ndcodes",
+      "publishedAt": "2026-12-19T18:19:54Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "If your product uses AI to make a decisi…"
+    },
+    {
+      "id": "lobsters-rdx7ps",
+      "title": "What are you doing this weekend?",
+      "url": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 21,
+      "comments": 34,
+      "commentsUrl": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
+      "publishedAt": "2026-12-18T07:14:33.331-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z",
+      "summary": "34 comments"
+    },
+    {
+      "id": "hn-50969998",
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "source": "hacker-news",
+      "categories": [
+        "other"
+      ],
+      "score": 19,
+      "comments": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50969998",
+      "author": "dantyti",
+      "publishedAt": "2026-12-19T20:49:45.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z",
+      "summary": "RESIDENT.NGO | 23 October 2026 Part I. W…"
+    },
+    {
+      "id": "devto-5313029",
+      "title": "I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict",
+      "url": "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m",
+      "source": "devto",
+      "categories": [
+        "backend"
+      ],
+      "score": 19,
+      "comments": 12,
+      "author": "wiseai",
+      "publishedAt": "2026-12-19T15:34:55Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "Hello 👋!   So there I was, staring at P…"
+    },
+    {
+      "id": "lobsters-vvvp9q",
+      "title": "XMPP Channel Binding",
+      "url": "https://blog.prosody.im/channel-binding/",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 18,
+      "comments": 2,
+      "commentsUrl": "https://lobste.rs/s/vvvp9q/xmpp_channel_binding",
+      "publishedAt": "2026-12-19T04:50:04.257-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z",
+      "summary": "With the latest update to the popular Co…"
+    },
+    {
+      "id": "lobsters-09vro8",
+      "title": "The resurrection of StaLIN",
+      "url": "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 18,
+      "comments": 3,
+      "commentsUrl": "https://lobste.rs/s/09vro8/resurrection_stalin",
+      "publishedAt": "2026-12-18T04:45:21.803-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z"
+    },
+    {
+      "id": "devto-5294834",
+      "title": "Red light, green light but it's a statue heist :)",
+      "url": "https://dev.to/daniel_ng/red-light-green-light-but-its-a-statue-heist--31e8",
+      "source": "devto",
+      "categories": [
+        "other"
+      ],
+      "score": 16,
+      "comments": 2,
+      "author": "daniel_ng",
+      "publishedAt": "2026-12-19T10:43:47Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "This is a submission for the Presage Sma…"
+    },
+    {
+      "id": "devto-5178817",
+      "title": "When Does an MLflow Span End for a Streamed Response?",
+      "url": "https://dev.to/gde/when-does-an-mlflow-span-end-for-a-streamed-response-24ee",
+      "source": "devto",
+      "categories": [
+        "other"
+      ],
+      "score": 16,
+      "comments": 8,
+      "author": "raju_dandigam",
+      "publishedAt": "2026-12-19T14:56:00Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "My synthetic response iterator threw aft…"
+    },
+    {
+      "id": "lobsters-vm4z4s",
+      "title": "byhand.website",
+      "url": "https://byhand.website/",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 16,
+      "comments": 2,
+      "commentsUrl": "https://lobste.rs/s/vm4z4s/byhand_website",
+      "publishedAt": "2026-12-18T18:18:44.826-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z",
+      "summary": "An open guide to hand coded websites for…"
+    },
+    {
+      "id": "lobsters-hhe2zb",
+      "title": "The internet didn't get worse, you just got old",
+      "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 15,
+      "comments": 28,
+      "commentsUrl": "https://lobste.rs/s/hhe2zb/internet_didn_t_get_worse_you_just_got_old",
+      "publishedAt": "2026-12-19T01:54:43.395-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z",
+      "summary": "The internet was a very different place …"
+    },
+    {
+      "id": "hn-50970919",
+      "title": "SSHush – a policy-aware SSH agent",
+      "url": "https://sshu.sh/",
+      "source": "hacker-news",
+      "categories": [
+        "other"
+      ],
+      "score": 13,
+      "comments": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50970919",
+      "author": "bpierre",
+      "publishedAt": "2026-12-19T22:27:57.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z",
+      "summary": "An SSH agent for macOS that shows who is…"
+    },
+    {
+      "id": "lobsters-jlmio2",
+      "title": "Progress on Fearless SIMD since v1.0",
+      "url": "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 13,
+      "comments": 0,
+      "commentsUrl": "https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0",
+      "publishedAt": "2026-12-19T07:32:48.208-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z",
+      "summary": "Progress on Fearless SIMD since v1.0"
+    },
+    {
+      "id": "lobsters-dwawx9",
+      "title": "It took me 13 years to build a successor to Excel VBA",
+      "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 13,
+      "comments": 0,
+      "commentsUrl": "https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel",
+      "publishedAt": "2026-12-18T15:14:25.742-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z",
+      "summary": "What three architectures and thirteen ye…"
+    },
+    {
+      "id": "lobsters-okzh0p",
+      "title": "OpenWrt: Changes to the Security Support Policy",
+      "url": "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 12,
+      "comments": 0,
+      "commentsUrl": "https://lobste.rs/s/okzh0p/openwrt_changes_security_support_policy",
+      "publishedAt": "2026-12-18T20:05:49.207-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z",
+      "summary": "The OpenWrt project is reducing the secu…"
+    },
+    {
+      "id": "devto-5250170",
+      "title": "Leaving a \"Good Enough\" Job Is Weirdly Harder Than Leaving a Bad One",
+      "url": "https://dev.to/itsugo/leaving-a-good-enough-job-is-weirdly-harder-than-leaving-a-bad-one-4chg",
+      "source": "devto",
+      "categories": [
+        "other"
+      ],
+      "score": 11,
+      "comments": 2,
+      "author": "itsugo",
+      "publishedAt": "2026-12-19T13:53:46Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "Everyone talks about getting out of your…"
+    },
+    {
+      "id": "devto-5312511",
+      "title": "QLoRA on an 8 GB GPU: Gemma 4 E2B Beats the 12B It Learned From as an ADK Agent",
+      "url": "https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1",
+      "source": "devto",
+      "categories": [
+        "other"
+      ],
+      "score": 11,
+      "comments": 3,
+      "author": "xbill",
+      "publishedAt": "2026-12-19T14:08:46Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "A QLoRA adapter trained on one 8 GB RTX …"
+    },
+    {
+      "id": "devto-4991435",
+      "title": "My Tamper-Evident Log Wasn't. Release Day Caught It.",
+      "url": "https://dev.to/debashish_ghosal/my-tamper-evident-log-wasnt-release-day-caught-it-109f",
+      "source": "devto",
+      "categories": [
+        "other"
+      ],
+      "score": 11,
+      "comments": 6,
+      "author": "debashish_ghosal",
+      "publishedAt": "2026-12-19T16:00:00Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "My Tamper-Evident Log Wasn&#39;t. Releas…"
+    },
+    {
+      "id": "devto-4907933",
+      "title": "Nobody Owns the Token Bill",
+      "url": "https://dev.to/debashish_ghosal/nobody-owns-the-token-bill-4cph",
+      "source": "devto",
+      "categories": [
+        "other"
+      ],
+      "score": 11,
+      "comments": 9,
+      "author": "debashish_ghosal",
+      "publishedAt": "2026-12-19T06:00:00Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "Software used to cost money the way furn…"
+    },
+    {
+      "id": "devto-5313460",
+      "title": "Gemini Decision 2 in Practice: Upgrading, Real Benchmarks & Gotchas",
+      "url": "https://dev.to/gde/gemini-decision-2-in-practice-upgrading-real-benchmarks-gotchas-41mb",
+      "source": "devto",
+      "categories": [
+        "ai"
+      ],
+      "score": 10,
+      "comments": 2,
+      "author": "dazbo",
+      "publishedAt": "2026-12-19T16:42:22Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "Gemini Decision 2 in Practice: Upgrading…"
+    },
+    {
+      "id": "lobsters-0tsgpr",
+      "title": "Deploying a payphone on a tiny Pacific Island for fun and zero profit",
+      "url": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 10,
+      "comments": 0,
+      "commentsUrl": "https://lobste.rs/s/0tsgpr/deploying_payphone_on_tiny_pacific",
+      "publishedAt": "2026-12-19T13:15:33.259-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z"
+    },
+    {
+      "id": "devto-5312507",
+      "title": "Show me your open-source project (Second Edition)",
+      "url": "https://dev.to/polliog/show-me-your-open-source-project-second-edition-4209",
+      "source": "devto",
+      "categories": [
+        "other"
+      ],
+      "score": 9,
+      "comments": 3,
+      "author": "polliog",
+      "publishedAt": "2026-12-19T14:07:10Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "Hello Everyone! 👋  One year ago I wrote…"
+    },
+    {
+      "id": "lobsters-rzpbu5",
+      "title": "Semantic Versioning is Dead",
+      "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 9,
+      "comments": 13,
+      "commentsUrl": "https://lobste.rs/s/rzpbu5/semantic_versioning_is_dead",
+      "publishedAt": "2026-12-19T09:55:05.626-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z",
+      "summary": "It&#39;s time for you to either invest i…"
+    },
+    {
+      "id": "hn-50934692",
+      "title": "Tektronix TDS3000(B) Rotary Encoder Repair",
+      "url": "https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html",
+      "source": "hacker-news",
+      "categories": [
+        "ai",
+        "infra"
+      ],
+      "score": 8,
+      "comments": 0,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50934692",
+      "author": "surprisetalk",
+      "publishedAt": "2026-12-17T12:20:08.000Z",
+      "fetchedAt": "2026-12-19T23:46:59.874Z"
+    },
+    {
+      "id": "lobsters-bc8opq",
+      "title": "Linear scan register allocation in Datalog",
+      "url": "https://bernsteinbear.com/blog/lsra-datalog/",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 8,
+      "comments": 1,
+      "commentsUrl": "https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog",
+      "publishedAt": "2026-12-19T11:59:56.415-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z",
+      "summary": "Note: This was supposed to be published …"
+    },
+    {
+      "id": "devto-5255379",
+      "title": "Offline SMS Buddy: Explaining Confusing SMS to Older Users, 100% On-Device",
+      "url": "https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej",
+      "source": "devto",
+      "categories": [
+        "other"
+      ],
+      "score": 7,
+      "comments": 4,
+      "author": "abhisekroy169",
+      "publishedAt": "2026-12-19T16:13:11Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "This is a submission for the Sentry Agen…"
+    },
+    {
+      "id": "devto-5307449",
+      "title": "Logtide 1.9.0: Traces Rebuilt (Plus Span Alerts and AI Conversations)",
+      "url": "https://dev.to/polliog/logtide-190-traces-rebuilt-plus-span-alerts-and-ai-conversations-ba8",
+      "source": "devto",
+      "categories": [
+        "other"
+      ],
+      "score": 7,
+      "comments": 3,
+      "author": "polliog",
+      "publishedAt": "2026-12-19T00:24:51Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "The 1.8.0 post ended with a list of what…"
+    },
+    {
+      "id": "devto-5311970",
+      "title": "GLM 5.4 Is Now on Amazon Bedrock: Loop Transformer, Image and Video Input and the Token Math",
+      "url": "https://dev.to/paullovelace/glm-54-is-now-on-amazon-bedrock-loop-transformer-image-and-video-input-and-the-token-math-56gj",
+      "source": "devto",
+      "categories": [
+        "ai"
+      ],
+      "score": 6,
+      "comments": 0,
+      "author": "paullovelace",
+      "publishedAt": "2026-12-19T12:33:41Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "Z.ai GLM 5.4 is on Amazon Bedrock with a…"
+    },
+    {
+      "id": "lobsters-3miz8j",
+      "title": "Nitrokey is now  FIDO Level 2 certified",
+      "url": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 6,
+      "comments": 0,
+      "commentsUrl": "https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified",
+      "publishedAt": "2026-12-19T15:14:39.370-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z"
+    },
+    {
+      "id": "lobsters-gv9kwt",
+      "title": "Practical Pigment Mixing for Digital Painting",
+      "url": "https://www.youtube.com/watch?v=_qa5iWdfNKg",
+      "source": "lobsters",
+      "categories": [
+        "other"
+      ],
+      "score": 6,
+      "comments": 0,
+      "commentsUrl": "https://lobste.rs/s/gv9kwt/practical_pigment_mixing_for_digital",
+      "publishedAt": "2026-12-19T01:07:07.754-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z",
+      "summary": "Enjoy the videos and music you love, upl…"
+    },
+    {
+      "id": "devto-5312221",
+      "title": "Just Tell Us Exactly How You Did It",
+      "url": "https://dev.to/jon_at_backboardio/just-tell-us-exactly-how-you-did-it-5e8o",
+      "source": "devto",
+      "categories": [
+        "other"
+      ],
+      "score": 5,
+      "comments": 2,
+      "author": "jon_at_backboardio",
+      "publishedAt": "2026-12-19T13:28:27Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "Three requests this week assumed IP does…"
+    },
+    {
+      "id": "lobsters-iz3or3",
+      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+      "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+      "source": "lobsters",
+      "categories": [
+        "ai",
+        "infra"
+      ],
+      "score": 4,
+      "comments": 0,
+      "commentsUrl": "https://lobste.rs/s/iz3or3/concurrency_linux_ip_stack_using_rss_ip",
+      "publishedAt": "2026-12-19T05:09:47.066-06:00",
+      "fetchedAt": "2026-12-19T23:46:59.973Z",
+      "summary": "The recent Linux kernel TCP race conditi…"
+    },
+    {
+      "id": "devto-5307373",
+      "title": "anthropic 2.0 Made MessageParam(...) a TypeError. Only Your Adapter Should Notice",
+      "url": "https://dev.to/gabrielanhaia/anthropic-20-made-messageparam-a-typeerror-only-your-adapter-should-notice-46di",
+      "source": "devto",
+      "categories": [
+        "ai"
+      ],
+      "score": 3,
+      "comments": 2,
+      "author": "gabrielanhaia",
+      "publishedAt": "2026-12-19T00:01:03Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "The Python SDK 2.0 split MessageParam in…"
+    },
+    {
+      "id": "devto-5310281",
+      "title": "Stop Writing Rules for Coding Agents When Code Can Enforce Them",
+      "url": "https://dev.to/tomerbendavid/stop-writing-rules-for-coding-agents-when-code-can-enforce-them-4g6i",
+      "source": "devto",
+      "categories": [
+        "other"
+      ],
+      "score": 3,
+      "comments": 3,
+      "author": "tomerbendavid",
+      "publishedAt": "2026-12-19T08:15:16Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "Markdown rules in AGENTS.md and CLAUDE.m…"
+    },
+    {
+      "id": "devto-5311672",
+      "title": "I Think Programmers Are Selling the Wrong Part of Their Brain",
+      "url": "https://dev.to/numbpill3d/i-think-programmers-are-selling-the-wrong-part-of-their-brain-541d",
+      "source": "devto",
+      "categories": [
+        "other"
+      ],
+      "score": 3,
+      "comments": 0,
+      "author": "numbpill3d",
+      "publishedAt": "2026-12-19T11:45:09Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "On the economics of knowing exactly why …"
+    },
+    {
+      "id": "devto-5315044",
+      "title": "Bringing NVIDIA Run:ai Control Plane Ideas to Docker Compose: Node Pools, Fair-Share Borrowing, 3-Layer Policies & Read-Only MCP",
+      "url": "https://dev.to/gde/bringing-nvidia-runai-control-plane-ideas-to-docker-compose-node-pools-fair-share-borrowing-51d2",
+      "source": "devto",
+      "categories": [
+        "ai",
+        "infra"
+      ],
+      "score": 2,
+      "comments": 2,
+      "author": "marioezquerro",
+      "publishedAt": "2026-12-19T22:42:11Z",
+      "fetchedAt": "2026-12-19T23:46:59.575Z",
+      "summary": "How we studied NVIDIA Run:ai&#39;s open-…"
+    }
+  ],
+  "stats": {
+    "total": 208,
+    "bySource": {
+      "hatena-bookmark": 29,
+      "zenn": 19,
+      "publickey": 15,
+      "qiita": 30,
+      "itmedia": 49,
+      "hacker-news": 24,
+      "lobsters": 22,
+      "devto": 20
+    },
+    "byCategory": {
+      "other": 144,
+      "ai": 41,
+      "infra": 20,
+      "backend": 6,
+      "security": 6,
+      "frontend": 1
+    }
+  }
+}
